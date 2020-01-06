@@ -1,7 +1,8 @@
-== Heartbeat ==
+[Heartbeat](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#heartbeat)
+<hr />
 This is used to check if the service is up.
+<br />
 
-++++
 
 <table>
     <tbody>
@@ -32,14 +33,12 @@ This is used to check if the service is up.
     </tbody>
 </table>
 
-++++
 
-{empty} +
-
-== Create profile ==
+[Create profile](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#create-profile) 
+<hr />
 This is used to create and register a new profile and wallet.
 
-++++
+
 
 <table>
     <tbody>
@@ -93,14 +92,12 @@ This is used to create and register a new profile and wallet.
     </tbody>
 </table>
 
-++++
 
-{empty} +
 
-== Update profile ==
+[Update profile](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#update-profile)
+<hr /> 
 This is used to update profile.
 
-++++
 
 <table>
     <tbody>
@@ -158,14 +155,12 @@ This is used to update profile.
     </tbody>
 </table>
 
-++++
 
-{empty} +
-
-== Get profile ==
+[Get profile](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#get-profile)
+<hr />
 This is use to get profile.
 
-++++
+
 
 <table>
     <tbody>
@@ -213,14 +208,13 @@ This is use to get profile.
     </tbody>
 </table>
 
-++++
 
-{empty} +
 
-== Get wallet ==
+[Get wallet](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#get-wallet)
+<hr />
 This is used to get value of profile wallet.
 
-++++
+
 
 <table>
     <tbody>
@@ -262,14 +256,13 @@ This is used to get value of profile wallet.
     </tbody>
 </table>
 
-++++
 
-{empty} +
 
-== New pay ==
+[New pay](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#new-pay)
+<hr />
 This is used to create a new payment from order and create new transaction and redirect to zarinpall. .
 
-++++
+
 
 <table>
     <tbody>
@@ -309,14 +302,12 @@ This is used to create a new payment from order and create new transaction and r
     </tbody>
 </table>
 
-++++
 
-{empty} +
 
-== Get callback==
-This is used to get callback of pay and need authority and transactionID query params.
+[Get callback](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#get-callback)
+<hr />
+this is used to get callback of pay and need authority and transactionID query params.
 
-++++
 
 <table>
     <tbody>
@@ -337,7 +328,7 @@ This is used to get callback of pay and need authority and transactionID query p
         <tr>
             <th>Response OK</th>
             <td>
-                <strong>200</strong> ""
+                <strong>200</strong> OK
                 <p> </p>
             </td>
         </tr>
@@ -352,14 +343,12 @@ This is used to get callback of pay and need authority and transactionID query p
     </tbody>
 </table>
 
-++++
 
-{empty} +
-
-== Get transactions ==
+[Get transactions](https://github.com/sabereen/fum-cloud-shop/wiki/API-Reference-V1#get-transactions)
+<hr /> 
 This is used to get list of transactions. 
 
-++++
+
 
 <table>
     <tbody>
@@ -400,5 +389,5 @@ This is used to get list of transactions.
     </tbody>
 </table>
 
-++++
+
 
