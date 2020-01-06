@@ -81,7 +81,6 @@ This is used to create and register a new profile and wallet.
 }
 </pre>
             </td>
- 
         </tr>
         <tr>
             <th>Response ERROR</th>
@@ -209,7 +208,6 @@ This is use to get profile.
                 <strong>401</strong> Invalid Token
                 <br />
                 <strong>404</strong> Email Not Found
-              
             </td>
         </tr>
     </tbody>
@@ -259,7 +257,6 @@ This is used to get value of profile wallet.
                 <strong>400</strong> Invalid Parameters
                 <br />
                 <strong>401</strong> Invalid Token / Not Authorized
-               
             </td>
         </tr>
     </tbody>
@@ -307,7 +304,6 @@ This is used to create a new payment from order and create new transaction and r
                 <strong>400</strong> Invalid Parameters
                 <br />
                 <strong>401</strong> Invalid Token / Not Authorized
-                
             </td>
         </tr>
     </tbody>
@@ -350,7 +346,6 @@ This is used to get callback of pay and need authority and transactionID query p
             <td>
                 <strong>400</strong> Invalid Parameters
                 <br />
-                
                 <strong>404</strong> transaction Not Found
             </td>
         </tr>
@@ -382,7 +377,6 @@ This is used to get list of transactions.
             <th>Request Body</th>
             <td>
                 <p> </p>
-
             </td>
         </tr>
         <tr>
@@ -400,9 +394,7 @@ This is used to get list of transactions.
                 <br />
                 <strong>401</strong> Invalid Token / Not Authorized
                 <br />
-                
                 <strong>404</strong>  Not Found
-                
             </td>
         </tr>
     </tbody>
